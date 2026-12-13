@@ -1,0 +1,8 @@
+/* Thornbanner stage: dark vale backdrop, centred 1280x720 canvas, no assets. */
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#0b0e14;color:#e8dfc8;font-family:Georgia,'Times New Roman',serif}
+body{min-height:100vh;background:radial-gradient(1100px 620px at 50% 18%,#26314a 0%,#141a29 48%,#0b0e14 100%)}
+#stage{display:flex;flex-direction:column;align-items:center;gap:8px;padding:14px 10px 18px}
+#game{width:min(1280px,98vw);height:auto;aspect-ratio:16/9;background:#101623;border:2px solid #8a6d2f;border-radius:10px;box-shadow:0 18px 60px rgba(0,0,0,.65),0 0 0 4px rgba(232,179,75,.08);cursor:pointer}
+#hint{margin:0;font-size:13px;letter-spacing:.02em;color:#b9ac8d;text-align:center}
+@media (max-width:760px){#hint{font-size:11px}}
